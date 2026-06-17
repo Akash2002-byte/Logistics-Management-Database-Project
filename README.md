@@ -1,2 +1,22 @@
-# Logistics-Management-Database-Project
-Designed and administered a PostgreSQL-based Logistics Management Database supporting shipment tracking, warehouse operations, fleet management, and payment processing. Implemented High Availability using Patroni, Streaming Replication, PgBouncer, HAProxy, Prometheus, and Grafana to ensure performance, scalability, and business continuity.
+# Logistics Management Database Project
+
+PostgreSQL DBA Project demonstrating schema design, replication, HA, backups, monitoring, and performance tuning.
+
+## Stack
+- PostgreSQL 17
+- Patroni
+- ETCD
+- HAProxy
+- PgBouncer
+- pgBackRest
+- Prometheus
+- Grafana
+- AWS EC2
+
+## Features
+- Shipment Tracking
+- Fleet Management
+- Warehouse Management
+- Billing & Payments
+- High Availability
+- Backup & Recovery

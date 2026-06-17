@@ -1,0 +1,6 @@
+
+scope: logistics-cluster
+
+postgresql:
+  parameters:
+    max_connections: 500
